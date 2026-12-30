@@ -1,0 +1,103 @@
+ZENTRA END USER LICENSE AGREEMENT
+Version 1.0, 30 December 2026
+
+(Bản tiếng Việt ở bên dưới.)
+
+This agreement is between you and the developer of Zentra, who publishes it on GitHub as
+"abcxyzerq" (the "Developer"). By installing or using Zentra version 0.10.0 or later (the
+"Software"), you accept it. If you do not accept it, do not install or use the Software.
+
+1. Licence. The Software is licensed, not sold. The Developer grants you a personal,
+non-exclusive, non-transferable, revocable licence to install and use it on computers you
+control, including to trade your own accounts.
+
+2. What you may not do. Unless the Developer agrees in writing, or the law allows it whatever
+this agreement says, you may not:
+  a. copy the Software for others, publish, sell, rent, lend or sublicense it;
+  b. modify it, or make or distribute works based on it;
+  c. decompile, disassemble or otherwise reverse engineer it;
+  d. remove or change its notices, or present it as your own product.
+
+3. Your content. Your scripts, strategies, drawings, journal and settings stay yours.
+
+4. Third-party software. The Software contains components under their own licences, listed in
+licenses.txt beside the program. Those licences govern those components, and nothing here
+limits the rights they give you, including the right to the source of files under the Mozilla
+Public License 2.0.
+
+5. Earlier versions. Copies of versions before 0.10.0 that were given to you under the Apache
+License 2.0 stay under that licence.
+
+6. Other services. MetaTrader 5, brokers, exchanges, data sources and messaging services belong
+to others and have their own terms. The Developer does not control them and does not promise
+that they stay available or correct.
+
+7. Trading risk. The Software is a tool, not financial advice. Trading can lose all of your
+money. Backtests, simulations and indicators do not promise future results. You alone decide
+on and answer for every order, including orders sent by strategies and Expert Advisors.
+
+8. No warranty. The Software is provided "as is", without warranty of any kind, as far as the
+law allows. It may contain errors, stop, or show late or wrong data.
+
+9. Liability. As far as the law allows, the Developer is not liable for trading losses, lost
+profit, lost data or any indirect damage from the Software. Nothing here excludes liability
+that the law does not allow to be excluded.
+
+10. End. This licence ends if you break this agreement. You must then stop using the Software
+and delete it. Sections 3 to 9 and 11 continue.
+
+11. Law. The laws of Vietnam govern this agreement, without taking away protection that the
+consumer law of your country gives you. If one part is not valid, the rest still applies. If
+the two languages differ, the English text applies, unless the law requires otherwise.
+
+
+THỎA THUẬN CẤP PHÉP NGƯỜI DÙNG CUỐI ZENTRA
+Phiên bản 1.0, ngày 30 tháng 12 năm 2026
+
+Thỏa thuận này là giữa bạn và nhà phát triển Zentra, người phát hành phần mềm trên GitHub với
+tên "abcxyzerq" ("Nhà phát triển"). Khi cài đặt hoặc sử dụng Zentra từ phiên bản 0.10.0 trở đi
+("Phần mềm"), bạn chấp nhận thỏa thuận này. Nếu không chấp nhận, vui lòng không cài đặt hoặc
+sử dụng Phần mềm.
+
+1. Quyền sử dụng. Phần mềm được cấp phép, không phải được bán. Nhà phát triển cấp cho bạn quyền
+cá nhân, không độc quyền, không chuyển nhượng, có thể thu hồi, để cài đặt và sử dụng Phần mềm
+trên máy tính của bạn, kể cả để giao dịch trên tài khoản của chính bạn.
+
+2. Điều không được làm. Trừ khi Nhà phát triển đồng ý bằng văn bản, hoặc pháp luật vẫn cho phép
+bất kể thỏa thuận này, bạn không được:
+  a. sao chép Phần mềm cho người khác, phát tán, bán, cho thuê, cho mượn hoặc cấp phép lại;
+  b. sửa đổi Phần mềm, tạo hoặc phát tán sản phẩm dựa trên Phần mềm;
+  c. dịch ngược, phân rã hoặc phân tích ngược Phần mềm bằng cách khác;
+  d. xóa hoặc sửa các thông báo của Phần mềm, hoặc giới thiệu Phần mềm là sản phẩm của bạn.
+
+3. Nội dung của bạn. Script, chiến lược, hình vẽ, nhật ký và cài đặt của bạn vẫn thuộc về bạn.
+
+4. Phần mềm của bên thứ ba. Phần mềm có các thành phần theo giấy phép riêng, liệt kê trong file
+licenses.txt cạnh chương trình. Các giấy phép đó áp dụng cho các thành phần đó. Thỏa thuận này
+không hạn chế quyền mà các giấy phép đó trao cho bạn, kể cả quyền nhận mã nguồn của các file
+theo Mozilla Public License 2.0.
+
+5. Phiên bản cũ. Các bản trước 0.10.0 đã được giao cho bạn theo Apache License 2.0 vẫn theo giấy
+phép đó.
+
+6. Dịch vụ khác. MetaTrader 5, sàn môi giới, sàn giao dịch, nguồn dữ liệu và dịch vụ nhắn tin
+thuộc về bên khác và có điều khoản riêng. Nhà phát triển không kiểm soát và không cam kết các
+dịch vụ đó luôn hoạt động hoặc chính xác.
+
+7. Rủi ro giao dịch. Phần mềm là công cụ, không phải lời khuyên tài chính. Giao dịch có thể làm
+bạn mất toàn bộ số tiền. Backtest, mô phỏng và chỉ báo không cam kết kết quả tương lai. Bạn tự
+quyết định và tự chịu trách nhiệm về mọi lệnh, kể cả lệnh do chiến lược và Expert Advisor gửi.
+
+8. Không bảo hành. Phần mềm được cung cấp "nguyên trạng", không kèm bảo hành nào, trong phạm vi
+pháp luật cho phép. Phần mềm có thể có lỗi, ngừng chạy, hoặc hiện dữ liệu trễ hay sai.
+
+9. Trách nhiệm. Trong phạm vi pháp luật cho phép, Nhà phát triển không chịu trách nhiệm về thua
+lỗ giao dịch, lợi nhuận bị mất, dữ liệu bị mất hay thiệt hại gián tiếp do Phần mềm. Thỏa thuận
+này không loại trừ trách nhiệm mà pháp luật không cho phép loại trừ.
+
+10. Chấm dứt. Quyền sử dụng chấm dứt nếu bạn vi phạm thỏa thuận này. Khi đó bạn phải ngừng sử
+dụng và xóa Phần mềm. Các mục 3 đến 9 và 11 vẫn có hiệu lực.
+
+11. Luật áp dụng. Thỏa thuận này theo pháp luật Việt Nam, và không làm mất quyền mà luật bảo vệ
+người tiêu dùng nơi bạn sống trao cho bạn. Nếu một phần không có hiệu lực, phần còn lại vẫn áp
+dụng. Nếu hai ngôn ngữ khác nhau, bản tiếng Anh được áp dụng, trừ khi pháp luật quy định khác.
